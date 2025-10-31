@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>CONVERSOR DE TEMPERATURA</title>
+</head>
+<body>
+    <div class="container">
+        <div class="box-container">
+            <form action="">
+                <h1>CONVERSOR DE TEMPERATURA</h1>
+                <fieldset class="primeiro_valor">
+                    <h2>Digite a temperatura:</h2>
+                    <input type="number" class="input_valor" name="valor" placeholder="Digite o valor">
+
+                    <select name="input" class="input">
+                        <option value="celsius">Celsius (°C)</option>
+                        <option value="fahrenheit">Fahrenheit (°F)</option>
+                        <option value="kelvin">Kelvin (K)</option>
+                    </select>
+                </fieldset>
+                <fieldset class="segundo_valor">
+                    <h2>Converter para:</h2>
+                    <select name="output" class="output">
+                        <option value="celsius">Celsius (°C)</option>
+                        <option value="fahrenheit">Fahrenheit (°F)</option>
+                        <option value="kelvin">Kelvin (K)</option>
+                    </select>
+                </fieldset>
+                <div class="btn">
+                    <button type="button" id="converter">CONVERTER</button>
+                    <button type="reset" id="limpar">LIMPAR</button>
+                </div>
+            </form>
+            <div class="resultado">
+                <h2>RESULTADO:</h2>
+                <h3 class="resultado_final">---</h3>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

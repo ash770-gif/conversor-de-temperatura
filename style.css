@@ -1,0 +1,115 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: black;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #192334;
+}
+
+.box-container{
+    background-color: #1e2e4f;
+    padding: 0 50px 50px 50px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 1, 0.5);
+}
+.primeiro_valor, .segundo_valor{
+    margin: 0;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: 0 solid ;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.input_valor{
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: 0 solid;
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: #31487a;
+}
+.input_valor::placeholder{
+    color: black;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+.input{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: 0 solid;
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: #31487a;
+    color: black;    
+}
+.input::placeholder{
+    color: black;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+.output{
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: 0 solid;
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: #31487a;
+}
+.output::placeholder{
+    color: black;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 5px;
+    border: 0 solid;
+    text-align: center;
+    background-color: #8fb3e2;
+    cursor: pointer;
+    font-weight: bold; 
+    margin-bottom: 10px;
+}
+button:hover{
+    background-color: #d9e1f1;
+}
+.resultado{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+h3{
+    text-align: center;
+    color: #d9e1f1;
+    margin-bottom: 20px
+}
